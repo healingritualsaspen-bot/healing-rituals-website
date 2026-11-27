@@ -1038,3 +1038,86 @@ Checked: 2026-09-18
 - Type/findings/limits: Evidence-based clinical guideline, not a trial; energy management is person-led and not curative, and fixed incremental increases are not recommended.
 - Access/status: Full official recommendations accessible 2026-11-20.
 - Cited by: Rest before the crash
+
+
+# Sources rechecked for practical follow-through revisions — 2026-11-27
+
+## Epton T, Harris PR, Kane R, van Koningsbruggen GM, Sheeran P. The impact of self-affirmation on health-behavior change: a meta-analysis. Health Psychology. 2015;34(3):187–196. doi:10.1037/hea0000116.
+- Type/population/findings/limits: Meta-analysis of 144 experimental tests across health-message acceptance, intentions and behavior; average effects were small and the studies did not test Healing Rituals or subconscious reprogramming.
+- Access/status: PubMed abstract and complete evidence record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Choosing an intention that feels true—not artificially positive
+
+## de Witte M, Spruit A, van Hooren S, Moonen X, Stams GJ. Effects of music interventions on stress-related outcomes. Health Psychology Review. 2020;14(2):294–324. doi:10.1080/17437199.2019.1627897.
+- Type/population/findings/limits: Systematic review and two meta-analyses of 104 randomized trials with varied interventions, populations and outcomes; it cannot isolate post-session silence or a live sound journey.
+- Access/status: PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: After the final note
+
+## Adiasto K, Beckers DGJ, van Hooff MLM, Roelofs K, Geurts SAE. Music listening and stress recovery in healthy individuals. PLOS ONE. 2022;17(6):e0270031. doi:10.1371/journal.pone.0270031.
+- Type/population/findings/limits: Meta-analysis of 14 experimental studies with 706 healthy participants; the pooled short-term stress-recovery effect was not significant and heterogeneity limits conclusions.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: After the final note
+
+## National Center for Complementary and Integrative Health. Reiki.
+- Type/population/findings/limits: US government evidence overview; Reiki is not clearly shown effective for a health-related purpose and the proposed energy field is not scientifically established.
+- Access/status: Full official page accessible 2026-11-27.
+- Cited by: Touch, no touch and changing your mind during energy work
+
+## Toussaint L, Nguyen QA, Roettger C, et al. Effectiveness of Progressive Muscle Relaxation, Deep Breathing, and Guided Imagery in Promoting Psychological and Physiological States of Relaxation. Evidence-Based Complementary and Alternative Medicine. 2021;2021:5924040. doi:10.1155/2021/5924040.
+- Type/population/findings/limits: Randomized comparison of one recorded 20-minute exercise in 60 healthy undergraduates; immediate relaxation outcomes do not establish sleep treatment or sustained effects.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: When your mind wanders during Guided Deep Rest
+
+## Lehrer PM, Gevirtz R. Heart rate variability biofeedback: how and why does it work? Frontiers in Psychology. 2014;5:756. doi:10.3389/fpsyg.2014.00756.
+- Type/population/findings/limits: Mechanistic review of structured HRV biofeedback; not evidence that a consumer wearable score validates a breathing practice.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Breath awareness without chasing a wearable score
+
+## Pilecki B, Luoma JB, Bathje GJ, Rhea J, Narloch VF. Ethical and legal issues in psychedelic harm reduction and integration therapy. Harm Reduction Journal. 2021;18:40. doi:10.1186/s12954-021-00489-1.
+- Type/population/findings/limits: Ethics and practice analysis, not an outcome trial; addresses scope, competence and legality without proving effectiveness.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Good integration includes boundaries, confidentiality and referral
+
+## Naidoo D, Schembri A, Cohen M. The health impact of residential retreats: a systematic review. BMC Complementary and Alternative Medicine. 2018;18:8. doi:10.1186/s12906-017-2078-4.
+- Type/population/findings/limits: Review of 23 heterogeneous retreat studies; small samples, limited follow-up and absent adverse-event reporting prevent component-level conclusions.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Private time and shared time
+
+## Karremans JC, Kappen G, Schellekens M, et al. Comparing the effects of a mindfulness versus relaxation intervention on romantic relationship wellbeing. Scientific Reports. 2020;10:21696. doi:10.1038/s41598-020-78919-6.
+- Type/population/findings/limits: Two-week randomized intervention with 562 dyads providing complete data; both conditions changed relationship measures and groups did not significantly differ. Not couples therapy.
+- Access/status: Full text accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Quiet connection
+
+## Vazquez Alvarez C, Mirza L, Das-Munshi J, Oswald TK. Social connection interventions and depression in young adults. Social Psychiatry and Psychiatric Epidemiology. 2025;60(3):549–562. doi:10.1007/s00127-024-02722-1.
+- Type/population/findings/limits: Review of six studies in young adults aged 18–24; small average depression effect, no significant pooled loneliness effect and limited generalizability.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Social connection and depression
+
+## Miller ML, McGuire JF. Targeting intolerance of uncertainty in treatment. Journal of Affective Disorders. 2023;341:283–295. doi:10.1016/j.jad.2023.08.132.
+- Type/population/findings/limits: Meta-analysis of 28 randomized trials of evidence-based treatment; structured therapy evidence does not establish a wellness exercise effect.
+- Access/status: PubMed abstract and complete record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Uncertainty, anxiety and the urge to get one more answer
+
+## Näsling J, Åström E, Jacobsson L, Ljungberg JK. Effect of Psychotherapy on Intolerance of Uncertainty. Clinical Psychology & Psychotherapy. 2024;31(4):e3026. doi:10.1002/cpp.3026.
+- Type/population/findings/limits: Meta-analysis of 22 studies with 1,491 participants; effects were large against passive controls but not significant against active controls, with substantial heterogeneity.
+- Access/status: PubMed abstract and complete record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Uncertainty, anxiety and the urge to get one more answer
+
+## Karabinski T, Haun VC, Nübold A, Wendsche J, Wegge J. Interventions for improving psychological detachment from work. Journal of Occupational Health Psychology. 2021;26(3):224–242. doi:10.1037/ocp0000280.
+- Type/population/findings/limits: Meta-analysis of 30 studies and 34 interventions with 3,725 participants; average effects were modest and varied interventions cannot offset excessive workload or unsafe employment.
+- Access/status: PubMed abstract and complete record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Ending the workday when your mind is still at work
+
+## Fehr R, Gelfand MJ, Nag M. The road to forgiveness. Psychological Bulletin. 2010;136(5):894–914. doi:10.1037/a0019993.
+- Type/population/findings/limits: Meta-analysis of 175 studies and 26,006 participants examining correlates of forgiveness; apology association does not establish causation or require reconciliation.
+- Access/status: PubMed records a 2011 erratum; central article remains active and no retraction was identified 2026-11-27.
+- Cited by: After the apology
+
+## Menzies RE, Zuccala M, Sharpe L, Dar-Nimrod I. The effects of psychosocial interventions on death anxiety. Journal of Anxiety Disorders. 2018;59:64–73. doi:10.1016/j.janxdis.2018.09.004.
+- Type/population/findings/limits: Review of 15 heterogeneous randomized trials; small evidence base and generally low study quality limit individual recommendations.
+- Access/status: PubMed abstract and complete record accessible; no correction or retraction notice identified 2026-11-27.
+- Cited by: Talking with someone you love about death
+
+## National Institute for Health and Care Excellence. ME/CFS: diagnosis and management. NICE guideline NG206. 2021.
+- Type/population/findings/limits: Evidence-based guideline, not a trial; energy management is person-led, not curative and does not use automatic increases.
+- Access/status: Full official recommendations accessible 2026-11-27.
+- Cited by: Thinking takes energy too

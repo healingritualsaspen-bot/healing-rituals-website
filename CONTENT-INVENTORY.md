@@ -1846,3 +1846,174 @@ These revisions deepen existing pages rather than create competing URLs. Origina
 - Internal links: Chronic Fatigue overview; energy-diary article; pacing article
 - Unique contribution: Adds a low-burden two-day review window without turning pacing into graded progression.
 - Follow-up: Recheck NICE guidance and emerging evidence on low-burden self-monitoring.
+
+
+# Practical follow-through revisions — 2026-11-27
+
+## Choosing an intention that feels true—not artificially positive
+- Category: Quantum Subconscious Reprogramming
+- URL: https://www.healingritualsaspen.com/articles/values-based-intentions-without-forced-positivity.html
+- Reader question / search intent: How can I revise an intention that feels forced without abandoning the value behind it?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/25133846/
+- Internal links: parent service page; everyday-choice article; self-critical-patterns article
+- Unique contribution: Adds a keep-the-value, revise-the-sentence practice and prevents affirmations from becoming a pass–fail test.
+- Follow-up: Monitor newer values-affirmation reviews that report real-world behavior and durability.
+
+## After the final note: why silence can be part of a sound experience
+- Category: Sound Healing & Vibrational Medicine
+- URL: https://www.healingritualsaspen.com/articles/silence-after-sound-and-gentle-integration.html
+- Reader question / search intent: How can I plan the transition after a sound journey without assuming silence has a proven effect?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/31167611/; https://pubmed.ncbi.nlm.nih.gov/35714120/
+- Internal links: parent service page; sound-overstimulation article; choice-and-agency article
+- Unique contribution: Adds a preplanned landing and incorporates materially conflicting music-and-stress evidence.
+- Follow-up: Monitor studies that directly compare music, silence and the transition between them.
+
+## Touch, no touch and changing your mind during energy work
+- Category: Reiki & Intuitive Energy Work
+- URL: https://www.healingritualsaspen.com/articles/touch-no-touch-and-consent-in-energy-work.html
+- Reader question / search intent: What consent options can remain easy to use once an energy-work session has begun?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://www.nccih.nih.gov/health/reiki
+- Internal links: parent service page; consent-and-comfort article; grounded-language article
+- Unique contribution: Adds a simple three-option consent menu while preserving the distinction between experience and evidence.
+- Follow-up: Recheck the NCCIH overview and maintain explicit touch/no-touch choice across related pages.
+
+## When your mind wanders during Guided Deep Rest
+- Category: Guided Deep Rest
+- URL: https://www.healingritualsaspen.com/articles/mind-wandering-during-guided-deep-rest.html
+- Reader question / search intent: Does Guided Deep Rest still count when my mind wanders throughout the practice?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/34306146/
+- Internal links: parent service page; insomnia-boundaries article; daytime-rest article
+- Unique contribution: Reframes success as returning and post-practice function rather than achieving a silent mind.
+- Follow-up: Monitor research that distinguishes immediate relaxation from sustained sleep and functional outcomes.
+
+## Breath awareness without chasing a wearable score
+- Category: Gentle Breathwork
+- URL: https://www.healingritualsaspen.com/articles/breath-awareness-without-wearable-scores.html
+- Reader question / search intent: When is a wearable score useful enough to guide a breathing decision?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/25101026/
+- Internal links: parent service page; comfortable-pacing article; cyclic-sighing article
+- Unique contribution: Adds a question-duration-decision rule that keeps consumer metrics subordinate to comfort and function.
+- Follow-up: Monitor validation studies comparing consumer wearable metrics with clinical HRV measurement.
+
+## Good integration includes boundaries, confidentiality and referral
+- Category: Plant-Assisted Journeys
+- URL: https://www.healingritualsaspen.com/articles/ethical-boundaries-in-psychedelic-integration.html
+- Reader question / search intent: What should a provider explain before psychedelic preparation or integration begins?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/33827588/
+- Internal links: parent service page; preparation-questions article; integration-meaning article
+- Unique contribution: Adds a five-part scope check covering role, exclusions, confidentiality, referral and ending.
+- Follow-up: Monitor professional ethics guidance and outcome research without converting it into dosing or access instructions.
+
+## Private time and shared time: finding the right retreat rhythm
+- Category: Private Wellness Retreats
+- URL: https://www.healingritualsaspen.com/articles/private-and-shared-time-in-a-wellness-retreat.html
+- Reader question / search intent: How can a private retreat alternate guided experiences, shared time and recovery?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/29316909/
+- Internal links: parent service page; retreat-spacing article; reentry article
+- Unique contribution: Adds an expansion-transition-choice rhythm that accounts for travel and altitude without claiming a researched formula.
+- Follow-up: Seek component-level retreat studies with active adverse-event reporting and longer follow-up.
+
+## Quiet connection: being together without forcing a conversation
+- Category: Couples Wellness & Reconnection
+- URL: https://www.healingritualsaspen.com/articles/quiet-connection-without-forcing-disclosure.html
+- Reader question / search intent: How can couples share quiet time without making silence feel like avoidance or a test?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://www.nature.com/articles/s41598-020-78919-6
+- Internal links: parent service page; listening-without-fixing article; shared-rest article
+- Unique contribution: Adds a bounded quiet agreement with explicit choice, exit and return points.
+- Follow-up: Monitor dyadic intervention research that includes diverse couples and reports adverse relationship effects.
+
+## Social connection and depression: support without forcing yourself to be social
+- Category: Depression
+- URL: https://www.healingritualsaspen.com/articles/social-connection-and-depression-without-forcing-socializing.html
+- Reader question / search intent: What is the smallest form of social contact that may feel possible when depression drains energy?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/39150513/
+- Internal links: Depression overview; behavioral-activation article; gentle-practices article
+- Unique contribution: Adds a graduated low-demand contact ladder while preserving urgent-care and population limits.
+- Follow-up: Monitor social-connection interventions beyond young adults and across depression severity levels.
+
+## Uncertainty, anxiety and the urge to get one more answer
+- Category: Anxiety
+- URL: https://www.healingritualsaspen.com/articles/uncertainty-anxiety-and-the-urge-for-reassurance.html
+- Reader question / search intent: How can I limit repeated reassurance-seeking without ignoring real danger or new information?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/37657623/; https://pubmed.ncbi.nlm.nih.gov/39036833/
+- Internal links: Anxiety overview; structured-practice article; grounding article
+- Unique contribution: Adds a bounded information rule and incorporates conflicting active-control evidence.
+- Follow-up: Monitor long-term and active-control trials targeting intolerance of uncertainty.
+
+## Ending the workday when your mind is still at work
+- Category: Stress
+- URL: https://www.healingritualsaspen.com/articles/ending-the-workday-and-psychological-detachment.html
+- Reader question / search intent: What can help the first few minutes after work feel like a real transition?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/34096763/
+- Internal links: Stress overview; recovery-cycle article; nature-pause article
+- Unique contribution: Adds a brief unfinished-item and sensory-transition sequence while keeping structural workload in view.
+- Follow-up: Monitor workplace-level detachment interventions and sustained functional outcomes.
+
+## After the apology: letting trust rebuild more slowly than words
+- Category: Relational Issues
+- URL: https://www.healingritualsaspen.com/articles/boundaries-after-an-apology-and-before-trust.html
+- Reader question / search intent: How can I observe whether an apology is followed by behavior that supports trust?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/20804242/
+- Internal links: Relational Issues overview; apology-and-forgiveness article; regulation-before-repair article
+- Unique contribution: Adds a behavior-and-time observation window without making forgiveness or reconciliation obligatory.
+- Follow-up: Review the indexed erratum and monitor longitudinal research on accountability and trust repair.
+
+## Talking with someone you love about death without forcing reassurance
+- Category: Fear of Death
+- URL: https://www.healingritualsaspen.com/articles/talking-with-loved-ones-about-mortality.html
+- Reader question / search intent: Should practical end-of-life planning and existential questions happen in the same conversation?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://pubmed.ncbi.nlm.nih.gov/30308474/
+- Internal links: Fear of Death overview; meaning-centered article; dignity-therapy article
+- Unique contribution: Separates practical and existential conversation lanes while preserving clinical and palliative roles.
+- Follow-up: Monitor trials that distinguish death anxiety, symptom distress, grief and communication outcomes.
+
+## Thinking takes energy too: pacing cognitive exertion with chronic fatigue
+- Category: Chronic Fatigue
+- URL: https://www.healingritualsaspen.com/articles/cognitive-exertion-and-pacing-with-chronic-fatigue.html
+- Reader question / search intent: How can I include preparation and recovery when pacing a cognitively demanding task?
+- Status: Published; substantially revised 2026-11-27
+- Publication date: 2026-10-09
+- Research-check date: 2026-11-27
+- Sources: https://www.nice.org.uk/guidance/ng206/chapter/Recommendations#energy-management
+- Internal links: Chronic Fatigue overview; symptom-contingent rest article; energy-diary article
+- Unique contribution: Adds a preparation-task-recovery model and preserves delayed post-exertional worsening.
+- Follow-up: Recheck NICE guidance and emerging evidence on cognitive exertion and low-burden monitoring.
