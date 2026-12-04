@@ -2017,3 +2017,176 @@ These revisions deepen existing pages rather than create competing URLs. Origina
 - Internal links: Chronic Fatigue overview; symptom-contingent rest article; energy-diary article
 - Unique contribution: Adds a preparation-task-recovery model and preserves delayed post-exertional worsening.
 - Follow-up: Recheck NICE guidance and emerging evidence on cognitive exertion and low-burden monitoring.
+
+
+# Evidence-to-application revisions — 2026-12-04
+
+These revisions deepen established URLs rather than create competing pages. Original publication dates are preserved; pages first committed on 2026-09-16 now explicitly record that actual publication date.
+
+## Guided imagery and emotional change: a closer look at the research
+- Category: Quantum Subconscious Reprogramming
+- URL: https://www.healingritualsaspen.com/articles/guided-imagery-and-emotional-change.html
+- Reader question / search intent: How can I tell the difference between feeling different during imagery and changing a pattern in daily life?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: NCCIH relaxation overview; Anamagh et al. 2024; Holmes and Mathews 2010
+- Internal links: parent service page; self-critical-pattern article; Explore the Work
+- Unique contribution: Separates immediate state, same-day carryover and real-life transfer without treating component evidence as validation of the combined process.
+- Follow-up: Monitor guided-imagery trials with active controls and sustained functional outcomes.
+
+## Can sound healing help with stress? What the studies show
+- Category: Sound Healing & Vibrational Medicine
+- URL: https://www.healingritualsaspen.com/articles/sound-healing-stress-research.html
+- Reader question / search intent: Does the research show immediate relaxation, durable stress change or a specific effect of singing bowls?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: Goldsby et al. 2017; Cai et al. 2025; de Witte et al. 2020; Stanhope and Weinstein 2020
+- Internal links: parent service page; first-session guide; Explore the Work
+- Unique contribution: Distinguishes immediate experience from durable outcomes and contrasts the 2025 review with the earlier low-certainty review.
+- Follow-up: Recheck for controlled trials that isolate instrument, volume, context and follow-up duration.
+
+## What research says about Reiki and gentle bodywork
+- Category: Reiki & Intuitive Energy Work
+- URL: https://www.healingritualsaspen.com/articles/energy-work-research.html
+- Reader question / search intent: Can Reiki, craniosacral and polarity findings be combined into one evidence claim?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: Guo et al. 2024; Ceballos-Laita et al. 2024; NCCIH Reiki overview; modality-specific trials already cited
+- Internal links: parent service page; modality-comparison article; Explore the Work
+- Unique contribution: Keeps modality evidence separate and places consent and comfort above unsupported mechanism claims.
+- Follow-up: Monitor higher-quality sham-controlled Reiki research and any updates to government evidence reviews.
+
+## Guided rest and sleep: what researchers are measuring
+- Category: Guided Deep Rest
+- URL: https://www.healingritualsaspen.com/articles/guided-rest-sleep-research.html
+- Reader question / search intent: Is feeling rested the same as improving sleep quality or treating insomnia?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: Sharpe et al. 2023; Rusch et al. 2019; Qaseem et al. 2016
+- Internal links: parent service page; rest-when-mind-is-active article; Explore the Work
+- Unique contribution: Separates restfulness, sleep quality and insomnia treatment, and rejects fixed sleep-equivalence claims.
+- Follow-up: Monitor adequately powered guided-rest trials with objective and functional outcomes.
+
+## Slow breathing, stress and mood: what the evidence suggests
+- Category: Gentle Breathwork
+- URL: https://www.healingritualsaspen.com/articles/slow-breathing-mood-research.html
+- Reader question / search intent: Which parts of breathwork research can safely inform a gentle everyday practice?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: Balban et al. 2023; Birdee et al. 2023; Fincham et al. 2023
+- Internal links: parent service page; everyday-stress article; Explore the Work
+- Unique contribution: Preserves the study-specific practices while using comfort and function—not intensity—as the public application rule.
+- Follow-up: Monitor adverse-event reporting and trials comparing gentle breathing with active controls.
+
+## Integration is more than interpreting the experience
+- Category: Plant-Assisted Journeys
+- URL: https://www.healingritualsaspen.com/articles/integration-is-more-than-interpretation.html
+- Reader question / search intent: How can I hold a powerful insight without treating it as an immediate command?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-18
+- Research-check date: 2026-12-04
+- Sources: Pilecki et al. 2021; Cheung et al. 2024
+- Internal links: parent service page; unclear-meaning article; preparation-and-integration questions
+- Unique contribution: Adds provisional meaning, reversible action and a four-lane support map without dosing or access instructions.
+- Follow-up: Monitor controlled integration research while keeping ethics analyses distinct from outcome evidence.
+
+## What stays with us after a retreat? Rest, practice and research
+- Category: Private Wellness Retreats
+- URL: https://www.healingritualsaspen.com/articles/wellness-retreat-research.html
+- Reader question / search intent: Which part of a bundled retreat creates benefit, and what can realistically continue at home?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: Epel et al. 2016; Blasche et al. 2021; Naidoo et al. 2018
+- Internal links: parent service page; planning guide; Explore the Work
+- Unique contribution: Separates retreat-level effects from component effects and turns re-entry into a small, reviewable experiment.
+- Follow-up: Seek retreat studies with component analysis, adverse-event reporting and longer follow-up.
+
+## Mindfulness and connection: what couples research can tell us
+- Category: Couples Wellness & Reconnection
+- URL: https://www.healingritualsaspen.com/articles/mindfulness-and-relationship-research.html
+- Reader question / search intent: What can couples research support without implying that shared rest is couples therapy?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-16
+- Research-check date: 2026-12-04
+- Sources: Carson et al. 2004; Kappen et al. 2018; Gable et al. 2004
+- Internal links: parent service page; shared-rest article; Explore the Work
+- Unique contribution: Adds relationship-safety boundaries and one observable responsiveness measure.
+- Follow-up: Monitor diverse dyadic trials with active controls and adverse relationship outcomes.
+
+## Movement and depression: supportive evidence without the “just exercise” message
+- Category: Depression
+- URL: https://www.healingritualsaspen.com/articles/movement-depression-evidence-and-gentle-choice.html
+- Reader question / search intent: How can movement evidence be applied without blame, pressure or ignoring capacity?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-25
+- Research-check date: 2026-12-04
+- Sources: Noetel et al. 2024 and its published erratum
+- Internal links: Depression overview; gentle-practices article; Explore the Work
+- Unique contribution: Translates a large network meta-analysis into minimum viable, capacity-aware movement and explicitly records the erratum.
+- Follow-up: Monitor higher-certainty trials and outcomes for people with pain, disability and post-exertional worsening.
+
+## Mindfulness and anxiety: what a comparison with medication actually showed
+- Category: Anxiety
+- URL: https://www.healingritualsaspen.com/articles/mindfulness-anxiety-trial-and-realistic-expectations.html
+- Reader question / search intent: What did noninferiority mean in the MBSR-versus-escitalopram trial?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-25
+- Research-check date: 2026-12-04
+- Sources: Hoge et al. 2023
+- Internal links: Anxiety overview; structured-practice article; Explore the Work
+- Unique contribution: Explains the researched dose, noninferiority design and why a wellness session is not interchangeable with either trial arm.
+- Follow-up: Monitor longer-term comparative outcomes, adherence and adverse events.
+
+## Self-compassion under stress: support without another self-improvement project
+- Category: Stress
+- URL: https://www.healingritualsaspen.com/articles/self-compassion-stress-without-self-improvement-pressure.html
+- Reader question / search intent: How can self-compassion support action without minimizing the external stressor?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-25
+- Research-check date: 2026-12-04
+- Sources: Ferrari et al. 2019; Han and Kim 2023
+- Internal links: Stress overview; recovery-cycle article; Explore the Work
+- Unique contribution: Pairs a compassionate response with one concrete support or boundary and adds higher-risk-of-bias evidence context.
+- Follow-up: Monitor active-control trials and durability beyond immediate post-intervention effects.
+
+## When one person pursues and the other retreats
+- Category: Relational Issues
+- URL: https://www.healingritualsaspen.com/articles/demand-withdraw-pattern-and-safer-conversations.html
+- Reader question / search intent: When is a smaller conversation useful, and when does power or violence make a couples exercise unsafe?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-25
+- Research-check date: 2026-12-04
+- Sources: Christensen and Heavey 1990/1992 record; Spencer et al. 2023
+- Internal links: Relational Issues overview; regulation-before-repair article; Explore the Work
+- Unique contribution: Prevents a neutral pattern label from hiding coercion and adds a bounded return-to-conversation structure.
+- Follow-up: Monitor longitudinal research separating correlation, causation and relationship-safety contexts.
+
+## Dignity, legacy and fear of death: what one structured therapy studied
+- Category: Fear of Death
+- URL: https://www.healingritualsaspen.com/articles/dignity-therapy-end-of-life-research-and-legacy.html
+- Reader question / search intent: Can legacy reflection be useful without claiming to deliver dignity therapy?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-25
+- Research-check date: 2026-12-04
+- Sources: Chochinov et al. 2011; Lee and Jeong 2023; later 2024 meta-analysis
+- Internal links: Fear of Death overview; meaning-centered article; Explore the Work
+- Unique contribution: Presents conflicting review findings and distinguishes a reflective question from structured palliative psychotherapy.
+- Follow-up: Monitor trials separating dignity, anxiety, depression, quality of life and family outcomes.
+
+## An energy diary without quotas
+- Category: Chronic Fatigue
+- URL: https://www.healingritualsaspen.com/articles/energy-diary-chronic-fatigue-without-fixed-goals.html
+- Reader question / search intent: What is the least burdensome way to notice delayed effects without turning tracking into graded progression?
+- Status: Published; substantially revised 2026-12-04
+- Publication date: 2026-09-25
+- Research-check date: 2026-12-04
+- Sources: NICE NG206; Sanal-Hayes et al. 2023; Sanal-Hayes et al. 2026 digital-tools discussion
+- Internal links: Chronic Fatigue overview; pacing article; Explore the Work
+- Unique contribution: Adds a three-item, delayed-effect diary and directly acknowledges heterogeneous pacing findings.
+- Follow-up: Monitor patient-centered digital pacing studies without allowing metrics to become activity quotas.

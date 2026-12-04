@@ -1121,3 +1121,101 @@ Checked: 2026-09-18
 - Type/population/findings/limits: Evidence-based guideline, not a trial; energy management is person-led, not curative and does not use automatic increases.
 - Access/status: Full official recommendations accessible 2026-11-27.
 - Cited by: Thinking takes energy too
+
+
+# Sources rechecked for evidence-to-application revisions — 2026-12-04
+
+## Arjmandy Anamagh M, et al. The effect of Guided imagery on perioperative anxiety in hospitalized adult patients: A systematic review of randomized controlled trials. Surgery in Practice and Science. 2024. PMID: 39845426.
+- Type/population/findings/limits: Systematic review of 9 studies in hospitalized adults; most reported lower perioperative anxiety, but samples, recordings, timing and measures varied.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Guided imagery and emotional change.
+
+## Cai Y, Yang G, Liu Y, et al. Therapeutic effects of singing bowls: A systematic review of clinical studies. Integrative Medicine Research. 2025;14:101144. doi:10.1016/j.imr.2025.101144.
+- Type/population/findings/limits: Review of 19 clinical studies from varied populations; 9 RCTs, 2 crossover studies, 1 non-randomized trial and 7 case series. Possible benefits were reported, but designs and outcomes were heterogeneous.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Can sound healing help with stress?
+
+## Guo X, et al. Therapeutic effects of Reiki on interventions for anxiety: a meta-analysis. BMC Palliative Care. 2024. PMID: 38872168.
+- Type/population/findings/limits: Meta-analysis involving 824 adults across heterogeneous clinical and general populations; pooled anxiety effects favored Reiki, while consistency varied by population and session pattern.
+- Access/status: Full text/PubMed record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: What research says about Reiki and gentle bodywork.
+
+## Ceballos-Laita L, Ernst E, Carrasco-Uribarren A, et al. Is Craniosacral Therapy Effective? A Systematic Review and Meta-Analysis. Healthcare. 2024;12(6):679. doi:10.3390/healthcare12060679.
+- Type/population/findings/limits: Review of 15 RCTs, 7 quantitatively synthesized; found no statistically significant or clinically relevant benefit for assessed musculoskeletal or non-musculoskeletal conditions, with seriously flawed positive pediatric trials.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: What research says about Reiki and gentle bodywork.
+
+## Sharpe E, Butler MP, Clark-Stone J, et al. A closer look at yoga nidra—early randomized sleep lab investigations. Journal of Psychosomatic Research. 2023;166:111169. doi:10.1016/j.jpsychores.2023.111169. PMID: 36731199.
+- Type/population/findings/limits: Early randomized pilot in adults with self-reported insomnia; feasibility-oriented and not a trial of Healing Rituals’ Guided Deep Rest.
+- Access/status: PubMed abstract accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Guided rest and sleep.
+
+## Rusch HL, Rosario M, Levison LM, et al. The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials. Annals of the New York Academy of Sciences. 2019;1445(1):5–16. PMID: 30575050.
+- Type/population/findings/limits: 18 trials with 1,654 participants; improvement versus nonspecific controls but not specific active sleep treatments, with low-to-moderate evidence strength.
+- Access/status: PubMed abstract accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Guided rest and sleep.
+
+## Fincham GW, Strauss C, Montero-Marin J, Cavanagh K. Effect of breathwork on stress and mental health. Scientific Reports. 2023;13:432. doi:10.1038/s41598-022-27247-y.
+- Type/population/findings/limits: Meta-analysis of 12 randomized trials and 785 adults for stress; small-to-medium average effect with moderate risk of bias and heterogeneous practices.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Slow breathing, stress and mood.
+
+## Pilecki B, Luoma JB, Bathje GJ, Rhea J, Narloch VF. Ethical and legal issues in psychedelic harm reduction and integration therapy. Harm Reduction Journal. 2021;18:40. doi:10.1186/s12954-021-00489-1.
+- Type/population/findings/limits: Ethics and practice analysis, not an outcome trial; supports careful scope, legality, referral and non-directive exploration.
+- Access/status: Full text accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Integration is more than interpreting the experience.
+
+## Cheung K, Propes C, Jacobs E, Earp BD, Yaden DB. Psychedelic group-based integration: ethical assessment and initial recommendations. International Review of Psychiatry. 2024;36(8):891–901. doi:10.1080/09540261.2024.2357678.
+- Type/population/findings/limits: Ethical review of possible group-integration benefits and risks; not a clinical outcome trial.
+- Access/status: PubMed abstract accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Integration is more than interpreting the experience.
+
+## Naidoo D, Schembri A, Cohen M. The health impact of residential retreats: a systematic review. BMC Complementary and Alternative Medicine. 2018;18:8. doi:10.1186/s12906-017-2078-4.
+- Type/population/findings/limits: 23 studies and 2,592 participants across heterogeneous bundled retreats; small samples, limited follow-up and no adverse-effect reporting limit component-level conclusions.
+- Access/status: Full text and PubMed record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: What stays with us after a retreat?
+
+## Carson JW, Carson KM, Gil KM, Baucom DH. Mindfulness-based relationship enhancement. Behavior Therapy. 2004;35(3):471–494. doi:10.1016/S0005-7894(04)80028-5.
+- Type/population/findings/limits: Randomized wait-list study in relatively happy, nondistressed couples; results do not establish treatment for severe conflict, coercion or violence.
+- Access/status: Abstract and bibliographic record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Mindfulness and connection.
+
+## Noetel M, Sanders T, Gallardo-Gómez D, et al. Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ. 2024;384:e075847. doi:10.1136/bmj-2023-075847.
+- Type/population/findings/limits: 218 studies, 495 arms and 14,170 participants meeting major-depression cutoffs; several exercise modalities favored, but only one study was low risk of bias and certainty was often low or very low.
+- Access/status: Full text and PubMed record accessible. Published erratum: BMJ. 2024;385:q1024, PMID 38806193. No retraction identified 2026-12-04.
+- Cited by: Movement and depression.
+
+## Hoge EA, Bui E, Mete M, et al. Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders. JAMA Psychiatry. 2023;80(1):13–21. doi:10.1001/jamapsychiatry.2022.3679.
+- Type/population/findings/limits: Noninferiority RCT of 276 adults with diagnosed anxiety disorders; 208 completed the primary analysis. Structured 8-week MBSR was noninferior within the prespecified margin, not equivalent to a single wellness practice.
+- Access/status: Full text and PubMed record accessible; comments were indexed, with no correction or retraction identified 2026-12-04.
+- Cited by: Mindfulness and anxiety.
+
+## Han A, Kim TH. Effects of Self-Compassion Interventions on Reducing Depressive Symptoms, Anxiety, and Stress: A Meta-Analysis. Mindfulness. 2023. doi:10.1007/s12671-023-02148-x.
+- Type/population/findings/limits: 56 RCTs; small-to-medium immediate effects and smaller follow-up effects, with high overall risk of bias and limited active-control evidence.
+- Access/status: PubMed abstract accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Self-compassion under stress.
+
+## Spencer CM, Mallory AB, Cafferky BM, et al. Relationship dynamics associated with emotional IPV perpetration and victimization: A meta-analysis. Journal of Marital and Family Therapy. 2023. doi:10.1111/jmft.12630.
+- Type/population/findings/limits: Meta-analysis of relationship dynamics associated with emotional intimate-partner violence; demand–withdraw, control and power variables were associated with perpetration, but association does not prove causation.
+- Access/status: PubMed abstract accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Demand–withdraw pattern.
+
+## Chochinov HM, Kristjanson LJ, Breitbart W, et al. Effect of dignity therapy on distress and end-of-life experience in terminally ill patients. Lancet Oncology. 2011;12(8):753–762. PMID: 21741309.
+- Type/population/findings/limits: Three-arm RCT with 441 assigned and 326 analyzed; no significant difference in primary distress outcomes, though several patient-reported end-of-life experience outcomes favored dignity therapy.
+- Access/status: PubMed abstract accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Dignity, legacy and fear of death.
+
+## Lee JL, Jeong Y. The Effect of Dignity Therapy on Terminally-Ill Adult Patients: A Systematic Review and Meta-Analysis. Iranian Journal of Public Health. 2023;52(1):10–22. doi:10.18502/ijph.v52i1.11661.
+- Type/population/findings/limits: Review of 10 studies and meta-analysis of 8 trials with 776 participants; dignity and anxiety improved, while quality of life and depression did not.
+- Access/status: Full text accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: Dignity, legacy and fear of death.
+
+## National Institute for Health and Care Excellence. ME/CFS: diagnosis and management. NICE guideline NG206. 2021, recommendations current at 2026-12-04.
+- Type/population/findings/limits: Evidence-based clinical guideline, not a trial; energy management is person-led, non-curative and includes cognitive, physical, emotional and social activity. Fixed incremental increases are not recommended.
+- Access/status: Full official recommendations accessible 2026-12-04.
+- Cited by: An energy diary without quotas.
+
+## Sanal-Hayes NEM, Mclaughlin M, Hayes LD, et al. A scoping review of pacing for management of ME/CFS: lessons learned for the long COVID pandemic. Journal of Translational Medicine. 2023;21:720. PMID: 37838675.
+- Type/population/findings/limits: Scoping review of 17 heterogeneous studies; 11 reported benefit, 4 no effect and 2 detriment, with generally poor-to-fair study quality.
+- Access/status: Full text or complete evidence record accessible; no correction or retraction notice identified 2026-12-04.
+- Cited by: An energy diary without quotas.
