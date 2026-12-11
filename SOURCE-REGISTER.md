@@ -206,7 +206,7 @@ Checked: 2026-09-18
 - Cited by: Slow breathing and heart-rate variability: why comfort matters more than a perfect count
 
 ## Studerus E, Gamma A, Kometer M, Vollenweider FX. Prediction of psilocybin response in healthy volunteers. PLOS ONE. 2012;7(2):e30800. doi:10.1371/journal.pone.0030800.
-- Link: https://pubmed.ncbi.nlm.nih.gov/22372143/
+- Link: https://pubmed.ncbi.nlm.nih.gov/22363492/
 - Study/source type, population, findings and limitations: Pooled analysis of controlled studies in carefully screened healthy volunteers; observational prediction cannot establish causation or generalize to unsupervised or clinical use.
 - Correction/retraction check: No notice identified on the journal, PubMed, government or guideline record checked 2026-09-25.
 - Access: Full source or full evidence page accessible.
@@ -812,7 +812,7 @@ Checked: 2026-09-18
 - Cited by: https://www.healingritualsaspen.com/articles/breathwork-evidence-comfort-over-intensity.html
 
 ## Studerus E, Gamma A, Kometer M, Vollenweider FX. Prediction of psilocybin response in healthy volunteers. PLOS ONE. 2012;7(2):e30800. doi:10.1371/journal.pone.0030800.
-- Link: https://pubmed.ncbi.nlm.nih.gov/22372143/
+- Link: https://pubmed.ncbi.nlm.nih.gov/22363492/
 - Study/source type, population, findings and limitations: Pooled analysis of controlled studies in carefully screened healthy volunteers; observational prediction cannot establish causation or generalize to unsupervised or clinical use. Full text or a complete evidence page was accessible. No correction or retraction notice was identified during the 2026-09-25 research check.
 - Correction/retraction check: Publisher, PubMed, government or guideline record reviewed 2026-11-06; any identified notice is stated in the article.
 - Access: Full source, official guidance or complete evidence page accessible unless otherwise noted.
@@ -1214,6 +1214,15 @@ Checked: 2026-09-18
 - Type/population/findings/limits: Evidence-based clinical guideline, not a trial; energy management is person-led, non-curative and includes cognitive, physical, emotional and social activity. Fixed incremental increases are not recommended.
 - Access/status: Full official recommendations accessible 2026-12-04.
 - Cited by: An energy diary without quotas.
+
+# Verification log — 2026-12-11 sustaining-change revisions
+
+The source records cited by the fourteen revised pages were rechecked against the linked publisher, PubMed, NCCIH, CDC or NICE record on 2026-12-11. The page-level source notes state access limits, population, intervention, principal finding and evidence boundary. No new correction or retraction notice was identified. Two inherited PubMed identifiers were corrected during this check:
+
+- Studerus E, Gamma A, Kometer M, Vollenweider FX. *Prediction of psilocybin response in healthy volunteers.* PLOS ONE. 2012;7(2):e30800. doi:10.1371/journal.pone.0030800. Correct PMID: 22363492. Pooled analysis of 23 controlled studies, 409 administrations in 261 screened healthy volunteers; predictor associations do not establish causation or generalize to unsupervised or clinical use. Full text was accessible. Cited by: Set, setting and support.
+- Naidoo D, Schembri A, Cohen M. *The health impact of residential retreats: a systematic review.* BMC Complementary and Alternative Medicine. 2018;18:8. doi:10.1186/s12906-017-2078-4. Correct PMID: 29316909. Review of 23 heterogeneous studies and 2,592 participants; bundled interventions, small samples, sparse follow-up and absent adverse-effect reporting prevent component-level conclusions. Full text was accessible. Cited by: Plan the return before the retreat begins.
+
+Other rechecked records: Toussaint et al. 2021 (randomized comparison; 60 healthy undergraduates; immediate outcomes only); de Witte et al. 2020 (meta-analysis of 104 music-intervention RCTs; heterogeneous interventions and populations); NCCIH Reiki overview (official evidence summary; no clearly demonstrated health effectiveness or scientific evidence for the proposed energy field); Fincham et al. 2023 (meta-analysis of 12 stress RCTs, 785 adults; small-to-medium average effect with risk-of-bias concerns); Karremans et al. 2020 (brief mindfulness-versus-relaxation relationship study; limited generalizability); Ekers et al. 2014 and Uphoff et al. 2020 (behavioral-activation reviews; structured therapy, not generic activity); Manzoni et al. 2008 (27-study relaxation meta-analysis; mixed designs and interventions); Breitbart et al. 2015 (253 adults with advanced cancer randomized to manualized group psychotherapy or supportive group therapy; some outcomes depended on analysis); current NICE NG206 and CDC ME/CFS guidance (official guidance, not trials; person-led energy management and avoidance of fixed incremental increases).
 
 ## Sanal-Hayes NEM, Mclaughlin M, Hayes LD, et al. A scoping review of pacing for management of ME/CFS: lessons learned for the long COVID pandemic. Journal of Translational Medicine. 2023;21:720. PMID: 37838675.
 - Type/population/findings/limits: Scoping review of 17 heterogeneous studies; 11 reported benefit, 4 no effect and 2 detriment, with generally poor-to-fair study quality.
